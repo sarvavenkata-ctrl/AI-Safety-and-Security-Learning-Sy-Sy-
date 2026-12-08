@@ -56,4 +56,55 @@ intelligence.
 
 ---
 
+## Our Learning and Research Methodology
+
+SySy follows a continuous five-stage learning and
+research methodology:
+
+### 1. Learn
+
+- Study AI Safety and Security fundamentals.
+- Review research papers, articles and technical frameworks.
+- Understand existing methods and their limitations.
+
+### 2. Question
+
+- Challenge assumptions and existing approaches.
+- Identify knowledge gaps and unresolved problems.
+- Formulate clear research questions.
+- Document potential research problems in the Problem Notebook.
+
+### 3. Experiment
+
+- Develop hypotheses and experimental methodologies.
+- Conduct controlled and reproducible experiments.
+- Establish appropriate evaluation metrics.
+- Collect and preserve reliable evidence.
+
+### 4. Analyse
+
+- Evaluate experimental results.
+- Investigate failure modes and potential root causes.
+- Distinguish evidence from assumptions.
+- Document limitations and alternative explanations.
+
+### 5. Publish
+
+- Document daily learning and discussions.
+- Publish experimental methodologies and findings.
+- Share code and datasets where appropriate.
+- Encourage community feedback and collaboration.
+
+## Research Principles
+
+- Evidence before conclusions.
+- Transparency before assumptions.
+- Reproducibility before claims.
+- Responsible and authorised experimentation.
+- Continuous learning through constructive feedback.
+
+> Learn → Question → Experiment → Analyse → upload → Repeat
+
+---
+
 
