@@ -107,4 +107,37 @@ research methodology:
 
 ---
 
+## From Learning to Research
+
+SySy is primarily a learning initiative focused on
+developing a strong understanding of AI Safety and
+Security.
+
+While learning, we actively explore opportunities
+to identify unresolved problems, investigate existing
+limitations and formulate potential research questions.
+
+Our approach involves:
+
+- Understanding existing knowledge and research.
+- Encouraging critical thinking and questioning.
+- Identifying potential research opportunities.
+- Reviewing existing literature before claiming novelty.
+- Evaluating the significance and feasibility of ideas.
+- Developing suitable ideas into systematic experiments.
+- Publishing evidence-based findings and limitations.
+
+Potential research opportunities are documented in
+the SySy Problem Notebook and periodically reviewed.
+
+Learning remains our primary objective, while
+research develops naturally through curiosity,
+critical thinking and systematic investigation.
+
+We distinguish between learning notes, observations,
+research proposals, experimental results and
+validated findings.
+
+---
+
 
