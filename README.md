@@ -20,3 +20,40 @@
 
 ---
 
+
+## About SySy
+
+SySy is an independent learning and research initiative
+focused on understanding Artificial Intelligence Safety
+and Security.
+
+The initiative aims to explore how AI systems work,
+why they fail, what risks they introduce, and how
+these risks can be identified, evaluated and mitigated.
+
+Through structured learning, critical discussions,
+practical experiments and open documentation, SySy
+aims to develop technical knowledge and contribute
+meaningfully to the AI Safety and Security community.
+
+## Our Mission
+
+To understand the challenges associated with AI systems
+and contribute towards the development of safer,
+more secure, reliable and trustworthy artificial
+intelligence.
+
+## Our Objectives
+
+- Develop a strong foundation in AI Safety and Security.
+- Understand existing and emerging AI risks.
+- Identify and investigate open research problems.
+- Conduct practical and reproducible experiments.
+- Critically analyse research papers and frameworks.
+- Document findings, failures and limitations.
+- Share knowledge openly with the community.
+- Encourage constructive discussion and collaboration.
+
+---
+
+
